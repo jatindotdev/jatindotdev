@@ -44,6 +44,15 @@ I'm a software engineer at **Headout**. Outside work, I make small apps at **Nid
   </tr>
 </table>
 
+## My own tools
+
+<table>
+  <tr>
+    <td width="72" align="center"><img src="assets/keys.png" width="56" alt="Keys icon"></td>
+    <td><b><a href="https://github.com/jatindotdev/keys">Keys</a></b> · Self-hosted<br>A vault that knows what a .p8 is. End-to-end encrypted credentials for developers, on your own Cloudflare account.<br><a href="https://github.com/jatindotdev/keys">Source</a></td>
+  </tr>
+</table>
+
 ## Find me
 
 [jatinkumar.dev](https://jatinkumar.dev) · [LinkedIn](https://linkedin.com/in/jatinnkumar) · [X](https://x.com/whynotjatin) · [Résumé](https://cv.jatinkumar.dev) · [Grab a chat](https://cal.com/jatin/chit-chat)
