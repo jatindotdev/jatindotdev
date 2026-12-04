@@ -2,56 +2,17 @@
 
 I'm a software engineer at **Headout**. Outside work, I make small apps at **Nidus Labs**.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💼 At work</h3>
-      <p><b><a href="https://www.headout.com">Headout</a></b><br>Software Engineer, Distribution team.</p>
-      <p>That work lives in private repos. More about me on <a href="https://jatinkumar.dev">jatinkumar.dev</a>.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/mark-on-dark-512.png">
-          <img src="assets/mark-512.png" width="22" alt="">
-        </picture>
-        After hours
-      </h3>
-      <p><b><a href="https://github.com/niduslabs-dev">Nidus Labs</a></b><br>A home for little ideas.</p>
-      <p>My one-person studio. Small apps for everyday life, most of them open source. See <a href="https://niduslabs.dev">niduslabs.dev</a>.</p>
-    </td>
-  </tr>
-</table>
+<p><a href="https://jatinkumar.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/work-dark.png"><img src="cards/work-light.png" width="50%" alt="At work: Headout. Software Engineer on the Distribution team."></picture></a><a href="https://github.com/niduslabs-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/nidus-dark.png"><img src="cards/nidus-light.png" width="50%" alt="After hours: Nidus Labs. A home for little ideas. My one-person studio making small apps."></picture></a></p>
 
 ## From the studio
 
-<table>
-  <tr>
-    <td width="72" align="center"><img src="assets/pane.png" width="56" alt="Pane icon"></td>
-    <td><b><a href="https://niduslabs.dev/pane">Pane</a></b> · Mac<br>The Android emulator in a clean Mac window, inside a device frame.<br><a href="https://github.com/niduslabs-dev/pane/releases/latest">Download</a> · <a href="https://github.com/niduslabs-dev/pane">Source</a></td>
-  </tr>
-  <tr>
-    <td width="72" align="center"><img src="assets/drop.png" width="56" alt="Drop icon"></td>
-    <td><b><a href="https://niduslabs.dev/drop">Drop</a></b> · Mac<br>Install Mac apps from a disk image in one click, without mounting it.<br><a href="https://github.com/niduslabs-dev/drop/releases/latest">Download</a> · <a href="https://github.com/niduslabs-dev/drop">Source</a></td>
-  </tr>
-  <tr>
-    <td width="72" align="center"><img src="assets/shelf.png" width="56" alt="Shelf icon"></td>
-    <td><b><a href="https://shelf.niduslabs.dev">Shelf</a></b> · Web<br>A small registry of Chromium extensions for Helium and ungoogled-chromium.<br><a href="https://shelf.niduslabs.dev">Browse</a> · <a href="https://github.com/niduslabs-dev/shelf">Source</a></td>
-  </tr>
-  <tr>
-    <td width="72" align="center"><img src="assets/splito.png" width="56" alt="Splito icon"></td>
-    <td><b><a href="https://niduslabs.dev/splito">Splito</a></b> · iPhone and Android · <i>Coming soon</i><br>Split expenses. Stay friends. Settle up over UPI.<br><a href="https://niduslabs.dev/splito">Learn more</a></td>
-  </tr>
-</table>
+<p><a href="https://niduslabs.dev/pane"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/niduslabs-dev/.github/main/profile/cards/pane-dark.png"><img src="https://raw.githubusercontent.com/niduslabs-dev/.github/main/profile/cards/pane-light.png" width="50%" alt="Pane, for Mac: the Android emulator in a clean Mac window, inside a device frame."></picture></a><a href="https://niduslabs.dev/drop"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/niduslabs-dev/.github/main/profile/cards/drop-dark.png"><img src="https://raw.githubusercontent.com/niduslabs-dev/.github/main/profile/cards/drop-light.png" width="50%" alt="Drop, for Mac: install Mac apps from a disk image in one click, without mounting it."></picture></a><br><a href="https://shelf.niduslabs.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/niduslabs-dev/.github/main/profile/cards/shelf-dark.png"><img src="https://raw.githubusercontent.com/niduslabs-dev/.github/main/profile/cards/shelf-light.png" width="50%" alt="Shelf, on the web: a small registry of Chromium extensions for Helium and ungoogled-chromium."></picture></a><a href="https://niduslabs.dev/splito"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/niduslabs-dev/.github/main/profile/cards/splito-dark.png"><img src="https://raw.githubusercontent.com/niduslabs-dev/.github/main/profile/cards/splito-light.png" width="50%" alt="Splito, coming soon: split expenses, stay friends, settle up over UPI."></picture></a></p>
+
+<sub>Source: <a href="https://github.com/niduslabs-dev/pane">Pane</a> · <a href="https://github.com/niduslabs-dev/drop">Drop</a> · <a href="https://github.com/niduslabs-dev/shelf">Shelf</a></sub>
 
 ## My own tools
 
-<table>
-  <tr>
-    <td width="72" align="center"><img src="assets/keys.png" width="56" alt="Keys icon"></td>
-    <td><b><a href="https://github.com/jatindotdev/keys">Keys</a></b> · Self-hosted<br>A vault that knows what a .p8 is. End-to-end encrypted credentials for developers, on your own Cloudflare account.<br><a href="https://github.com/jatindotdev/keys">Source</a></td>
-  </tr>
-</table>
+<p><a href="https://github.com/jatindotdev/keys"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/keys-dark.png"><img src="cards/keys-light.png" width="50%" alt="Keys, self-hosted: a vault that knows what a .p8 is. End-to-end encrypted."></picture></a></p>
 
 ## Find me
 
