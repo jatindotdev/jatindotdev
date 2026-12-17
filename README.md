@@ -16,4 +16,4 @@ I'm a software engineer at **Headout**. Outside work, I make small apps at **Nid
 
 ## Find me
 
-[jatinkumar.dev](https://jatinkumar.dev) · [LinkedIn](https://linkedin.com/in/jatinnkumar) · [X](https://x.com/jatinloll) · [Résumé](https://cv.jatinkumar.dev) · [Grab a chat](https://cal.com/jatin/chit-chat)
+[jatinkumar.dev](https://jatinkumar.dev) · [LinkedIn](https://linkedin.com/in/jatinnkumar) · [X](https://x.com/jatinloll) · [Résumé](https://jatinkumar.dev/cv) · [Grab a chat](https://cal.com/jatin/chit-chat)
